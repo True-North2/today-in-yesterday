@@ -1,1 +1,2 @@
-alert("uh-oh!");
+console.log("Here comes trouble");
+alert("uh-no!");
