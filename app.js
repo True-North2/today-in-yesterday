@@ -1,6 +1,4 @@
 console.log("Here comes trouble");
-console.log("Conflict resolved successfully!");
-console.log("App is now ready to run");
 alert("uh-no!");
 
 const currentTime = new Date().toLocaleTimeString();
@@ -11,6 +9,11 @@ function sayHello() {
 }
 sayHello();
 
-function calculateSum(a, b) {
-    return a + b;
+// FEATURE BRANCH CHANGES:
+const FEATURE_NAME = "awesome-feature";
+let counter = 0;
+
+function incrementCounter() {
+    counter++;
+    console.log(`Counter: ${counter}`);
 }
