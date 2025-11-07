@@ -1,4 +1,4 @@
-console.log("Here comes trouble");
+console.log("Here comes Git");
 alert("uh-no!");
 
 const currentTime = new Date().toLocaleTimeString();
